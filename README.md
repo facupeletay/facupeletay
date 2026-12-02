@@ -96,10 +96,10 @@ Soy **Analista de Sistemas** con un perfil versátil que une el mundo del **desa
 ### ⚡ Estado Dinámico del Perfil (Auto-actualizado)
 
 <!-- START_DYNAMIC_ACTIVITY -->
-- 📦 **Repositorios públicos activos:** `6` ([`liquid-terminal`](https://github.com/facupeletay/liquid-terminal), [`hybrid-nids-ml`](https://github.com/facupeletay/hybrid-nids-ml), [`nasa-turbofan-rul`](https://github.com/facupeletay/nasa-turbofan-rul), [`qa-api-monitor`](https://github.com/facupeletay/qa-api-monitor))
+- 📦 **Repositorios públicos activos:** `6` ([`nasa-turbofan-rul`](https://github.com/facupeletay/nasa-turbofan-rul), [`liquid-terminal`](https://github.com/facupeletay/liquid-terminal), [`hybrid-nids-ml`](https://github.com/facupeletay/hybrid-nids-ml), [`qa-api-monitor`](https://github.com/facupeletay/qa-api-monitor))
 - 🎯 **Enfoque actual:** Análisis de Sistemas • Desarrollo en Pascal & SQL • Full Stack (React/TS/Python/Java) & Flutter • QA Testing
 
-> 💡 **Arquitectura & APIs:** Validar contratos de entrada y manejar errores de forma predecible hace que el frontend (React/Flutter) sea mucho más resiliente.
+> 💡 **Principio QA del día:** Probar temprano (*Shift-Left Testing*) reduce exponencialmente el costo de corregir defectos en producción.
 <!-- END_DYNAMIC_ACTIVITY -->
 
 ---
